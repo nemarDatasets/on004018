@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG recordings for 200 object images presented in RSVP sequences at 5Hz or 20Hz",
-  "description": "EEG recordings from participants viewing 200 object images presented in rapid serial visual presentation (RSVP) streams at 5 Hz or 20 Hz. The dataset supports investigation of the temporal representational dynamics of visual object processing under rapid presentation conditions. It accompanies a published NeuroImage study on object representations in RSVP streams.",
-  "methods_description": "EEG recordings were collected while participants viewed object images presented in RSVP sequences at two different presentation rates (5 Hz and 20 Hz). The dataset includes recordings for 200 distinct object images.",
+  "description": "This dataset contains EEG recordings from participants viewing 200 object images presented in rapid serial visual presentation (RSVP) streams at 5 Hz or 20 Hz. It was collected to study the temporal representational dynamics of visual object processing under rapid presentation conditions. The recordings use a 63-channel scalp EEG montage and are organized in BIDS format.",
+  "methods_description": "63-channel BrainVision EEG recorded with a 10-10 electrode placement while participants viewed object images in RSVP sequences at 5 Hz or 20 Hz.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -22,7 +22,9 @@
       "term": "object recognition"
     },
     {
-      "term": "visual perception"
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
     },
     {
       "term": "representational dynamics"
@@ -64,8 +66,8 @@
     ".png",
     ".tsv",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "48f802cd9e11da57ffc5f4dedec6217adbd137f150980f5709cc88fc1da67213"
+  "resource_type_general": "Dataset",
+  "source_hash": "3f4b4d42a4cb9cbb9c778f622421b95839918df4903bac3dd40a5ec66272bd9e"
 }
