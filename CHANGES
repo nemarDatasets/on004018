@@ -1,3 +1,8 @@
+1.0.2 2026-12-30
+  - dataset_description.json: DatasetType "raw" added; BIDSVersion "1.0.0 + bep006" -> 1.11.1; Version 1.0.0 -> 1.0.2.
+  - participants.json: new; describes the columns testing_date, sex and age. participants.tsv unchanged.
+  - task-rsvp_eeg.json: MISCChannelCount 0, TriggerChannelCount 0 and EEGPlacementScheme "10-10" added; the file is indented differently, its other values are unchanged.
+  - README.md: new section "NEMAR curation changes" at the end. No recording or event file changed.
 2.0.0 2022-02-09
   - add all pp
 1.0.0 2022-02-09
