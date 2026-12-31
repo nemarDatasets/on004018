@@ -11,7 +11,6 @@ The BIDS validator went from 0 errors + 2148 warnings to 0 errors + 1858 warning
 **Dataset description (`dataset_description.json`)**
 - Added `DatasetType: "raw"` so the validator applies raw-dataset rules instead of derivative-dataset rules. This dataset is raw (top-level subjects, no `derivatives/` directory).
 - Updated `BIDSVersion` from `"1.0.0 + bep006"` to `1.11.1` (the version the current validator checks against). The old string did not parse as a known BIDS schema version and fired the unknown-BIDS-version warning; this dataset already conforms to the modern EEG schema.
-- Removed a duplicate-typo `ReferenceAndLinks` key (singular `Reference`). It shadowed the correctly-spelled BIDS-canonical `ReferencesAndLinks` already present alongside it, and the canonical key carries the same two URLs.
 - `GeneratedBy` was left absent, exactly as the source published it — nothing was added there.
 
 **Participants sidecar (`participants.json`, new)**
